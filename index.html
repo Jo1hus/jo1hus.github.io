@@ -3,59 +3,118 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Selected open-source projects by Muhammad Jolhas: Claude Code skills, Cloudflare Workers AI, Ollama, and browser-based developer tools.">
+  <meta name="description" content="Muhammad Jolhas builds open-source AI starter kits, Cloudflare Workers templates, and local-first developer tools. Explore the code, releases, and live demos.">
+  <meta property="og:title" content="Muhammad Jolhas — AI &amp; developer tools">
+  <meta property="og:description" content="Open-source AI starters and practical developer tools by Muhammad Jolhas.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jo1hus.github.io/">
   <link rel="canonical" href="https://jo1hus.github.io/">
   <link rel="stylesheet" href="style.css">
-  <title>Muhammad Jolhas — Open-source projects</title>
+  <title>Muhammad Jolhas — AI &amp; developer tools</title>
 </head>
 <body>
-  <a class="skip-link" href="#work">Skip to projects</a>
-  <header class="intro">
-    <div class="container">
-      <h1>Muhammad Jolhas</h1>
-      <p>I build practical tools for AI workflows, web development, and automation. I also explain everyday technology in Bangla through Learn with Jolhas.</p>
-      <nav aria-label="Profiles">
-        <a href="https://github.com/Jo1hus">GitHub profile</a>
-        <a href="https://youtube.com/channel/UCct3_0YVLe9S6u47liS8sEQ">Learn with Jolhas</a>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="wrap top">
+      <a class="brand" href="./" aria-label="Muhammad Jolhas home"><span aria-hidden="true">MJ</span> Muhammad Jolhas</a>
+      <nav aria-label="Main navigation">
+        <a href="#work">Projects</a>
+        <a href="#about">About</a>
+        <a class="nav-github" href="https://github.com/Jo1hus">GitHub <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
   </header>
-  <main id="work" class="container">
-    <h2>Selected projects</h2>
-    <div class="projects">
-      <article>
-        <h3><a href="https://github.com/Jo1hus/claude-code-cloudflare-workers-starter">Claude Code + Cloudflare Workers AI</a></h3>
-        <p>A starter template for an authenticated chat API, with a local mock and a tested request handler.</p>
+  <main id="main">
+    <section class="wrap hero" aria-labelledby="intro-heading">
+      <div class="hero-copy">
+        <h1 id="intro-heading">Practical tools for <em>AI &amp; the web.</em></h1>
+        <p>I’m Muhammad Jolhas. I build open-source starter kits and small tools for working with AI, developer data, and everyday technology.</p>
+        <a class="button" href="#work">Explore projects <span aria-hidden="true">↓</span></a>
+      </div>
+      <article class="spotlight">
+        <div class="spotlight-meta">
+          <span>Featured template</span>
+          <a href="https://github.com/Jo1hus/claude-code-cloudflare-workers-starter/releases/tag/v1.0.0" aria-label="Cloudflare Workers Starter release v1.0.0">v1.0.0 <span aria-hidden="true">↗</span></a>
+        </div>
+        <h2>Cloudflare Workers<br>AI Starter</h2>
+        <p>Start a token-protected AI chat API with Claude Code instructions, a local mock, and CI.</p>
+        <div class="terminal">
+          <pre><code><span aria-hidden="true">$ </span>npm test
+<span class="pass">✔ 6 tests passed</span>
+<span aria-hidden="true">$ </span>npm run demo</code></pre>
+        </div>
+        <a class="spotlight-link" href="https://github.com/Jo1hus/claude-code-cloudflare-workers-starter">View the starter template <span aria-hidden="true">↗</span></a>
       </article>
-      <article>
-        <h3><a href="https://github.com/Jo1hus/claude-code-skills-starter">Claude Code Skills Starter</a></h3>
-        <p>Three reusable skills, a small installer, and a guide to building your own skills.</p>
-      </article>
-      <article>
-        <h3><a href="https://github.com/Jo1hus/ollama-local-api-starter">Ollama Local API Starter</a></h3>
-        <p>Call a local language model with Python or curl, and practice against a mock API.</p>
-      </article>
-      <article>
-        <h3><a href="https://github.com/Jo1hus/creator-analytics-sqlite">Creator Analytics SQLite</a></h3>
-        <p>Store video analytics snapshots locally and export per-post view changes. Built with Python, SQL, and Shell.</p>
-      </article>
-      <article>
-        <h3><a href="https://github.com/Jo1hus/ai-batch-jsonl-validator">AI Batch JSONL Validator</a></h3>
-        <p>Catch missing fields and duplicate IDs in OpenAI and Gemini batch files before upload.</p>
-        <a class="demo" href="https://jo1hus.github.io/ai-batch-jsonl-validator/">Try the batch validator</a>
-      </article>
-      <article>
-        <h3><a href="https://github.com/Jo1hus/ai-agent-trace-viewer">AI Agent Trace Viewer</a></h3>
-        <p>See elapsed time and errors by stage in structured agent logs.</p>
-        <a class="demo" href="https://jo1hus.github.io/ai-agent-trace-viewer/">Try the trace viewer</a>
-      </article>
-      <article>
-        <h3><a href="https://github.com/Jo1hus/chatgpt-export-to-markdown">ChatGPT Export to Markdown</a></h3>
-        <p>Convert exported conversations to readable Markdown directly in your browser.</p>
-        <a class="demo" href="https://jo1hus.github.io/chatgpt-export-to-markdown/">Try the Markdown converter</a>
-      </article>
-    </div>
+    </section>
+
+    <section id="work" class="wrap work" aria-labelledby="work-heading">
+      <div class="section-heading">
+        <h2 id="work-heading">Selected projects</h2>
+        <a href="https://github.com/Jo1hus?tab=repositories">All repositories <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="grid">
+        <article class="project">
+          <span class="kind">AI coding</span>
+          <h3>Claude Code Skills Starter</h3>
+          <p>Install three example skills and learn how to write your own reusable Claude Code instructions.</p>
+          <div class="links"><a href="https://github.com/Jo1hus/claude-code-skills-starter">Code and setup <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="project">
+          <span class="kind">Python · Local AI</span>
+          <h3>Ollama Local API Starter</h3>
+          <p>Send a Python or curl request to a local model. Practice against a mock endpoint first.</p>
+          <div class="links"><a href="https://github.com/Jo1hus/ollama-local-api-starter">Code and setup <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="project">
+          <span class="kind">Python · SQL · Shell</span>
+          <h3>Creator Analytics SQLite</h3>
+          <p>Import video view snapshots into SQLite and export the latest counts and changes as CSV.</p>
+          <div class="links">
+            <a href="https://github.com/Jo1hus/creator-analytics-sqlite">Source code <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/Jo1hus/creator-analytics-sqlite/releases/tag/v0.1.0">Release <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="project">
+          <span class="kind">Browser · CLI</span>
+          <h3>AI Batch JSONL Validator</h3>
+          <p>Find duplicate IDs and missing fields in OpenAI and Gemini batch files before upload.</p>
+          <div class="links">
+            <a class="demo-link" href="https://jo1hus.github.io/ai-batch-jsonl-validator/">Try the demo <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/Jo1hus/ai-batch-jsonl-validator">Source code <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="project">
+          <span class="kind">Browser · Agent logs</span>
+          <h3>AI Agent Trace Viewer</h3>
+          <p>See how long each stage took and where errors occurred in structured agent logs.</p>
+          <div class="links">
+            <a class="demo-link" href="https://jo1hus.github.io/ai-agent-trace-viewer/">Try the demo <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/Jo1hus/ai-agent-trace-viewer">Source code <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="project">
+          <span class="kind">Browser · Data export</span>
+          <h3>ChatGPT Export to Markdown</h3>
+          <p>Turn exported conversations into readable Markdown. Your chat file is processed in the browser.</p>
+          <div class="links">
+            <a class="demo-link" href="https://jo1hus.github.io/chatgpt-export-to-markdown/">Try the demo <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/Jo1hus/chatgpt-export-to-markdown">Source code <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="wrap about" aria-labelledby="about-heading">
+      <h2 id="about-heading">About me</h2>
+      <div>
+        <p>I’m an independent developer based in Bangladesh. I’m interested in AI workflows, browser-based tools, and making software easier to try. Through Learn with Jolhas, I explain everyday technology in Bangla.</p>
+        <a href="https://youtube.com/channel/UCct3_0YVLe9S6u47liS8sEQ">Learn with Jolhas on YouTube <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
   </main>
-  <footer class="container"><a href="https://github.com/Jo1hus?tab=repositories">Browse all repositories on GitHub</a></footer>
+  <footer class="wrap footer">
+    <span>Muhammad Jolhas</span>
+    <a href="https://github.com/Jo1hus">GitHub profile <span aria-hidden="true">↗</span></a>
+  </footer>
 </body>
 </html>
