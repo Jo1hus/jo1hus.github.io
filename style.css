@@ -29,8 +29,10 @@ a:focus-visible { outline: 3px solid #137763; outline-offset: 4px; border-radius
 .skip { position: absolute; z-index: 3; top: .5rem; left: .5rem; padding: .65rem 1rem; background: var(--surface); transform: translateY(-180%); }
 .skip:focus { transform: translateY(0); }
 .hero { display: grid; grid-template-columns: 1.17fr minmax(0, 1fr); align-items: center; gap: clamp(2rem, 7vw, 6rem); padding-block: clamp(2.4rem, 7vw, 6rem); }
+.hero.hero-intro { grid-template-columns: minmax(0, 1fr); }
+.hero-intro h1 { max-width: 16ch; }
 .hero h1, h2, h3 { margin: 0; line-height: 1.1; letter-spacing: -.04em; }
-.hero h1 { font-size: clamp(3rem, 7.2vw, 6.3rem); font-weight: 800; max-width: 14ch; letter-spacing: -.065em; }
+.hero h1 { font-size: clamp(3rem, 7.2vw, 6.3rem); font-weight: 800; letter-spacing: -.065em; }
 .hero h1 em { color: var(--accent); font-style: normal; }
 .hero-copy > p { color: var(--muted); max-width: 32rem; font-size: clamp(1.04rem, 2vw, 1.25rem); margin-block: 1rem 1.55rem; }
 .button { display: inline-flex; justify-content: center; align-items: center; gap: .8rem; min-height: 3rem; padding: .55rem 1rem; border-radius: .5rem; color: #fff; background: var(--accent); font-weight: 700; text-decoration: none; }
